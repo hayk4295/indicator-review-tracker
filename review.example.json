@@ -1,0 +1,76 @@
+{
+  "observations": [
+    {
+      "observed_at": "2026-12-16T08:00:00Z",
+      "expires_at": "2026-12-17T08:00:00Z",
+      "id": "LAB-001",
+      "kind": "domain",
+      "value": "RELAY-TEST.example.",
+      "source": "simulated-mail",
+      "confidence": 92
+    },
+    {
+      "observed_at": "2026-12-16T08:00:00Z",
+      "expires_at": "2026-12-17T08:00:00Z",
+      "id": "LAB-002",
+      "kind": "domain",
+      "value": "relay-test.example",
+      "source": "simulated-proxy",
+      "confidence": 71
+    },
+    {
+      "observed_at": "2026-12-16T08:00:00Z",
+      "expires_at": "2026-12-17T08:00:00Z",
+      "id": "LAB-003",
+      "kind": "ip",
+      "value": "192.0.2.24",
+      "source": "simulated-edge",
+      "confidence": 84
+    },
+    {
+      "observed_at": "2026-12-16T08:00:00Z",
+      "expires_at": "2026-12-17T08:00:00Z",
+      "id": "LAB-004",
+      "kind": "ip",
+      "value": "192.0.2.24",
+      "source": "simulated-edge",
+      "confidence": 90
+    },
+    {
+      "observed_at": "2026-12-16T08:00:00Z",
+      "expires_at": "2026-12-17T08:00:00Z",
+      "id": "LAB-005",
+      "kind": "domain",
+      "value": "healthcheck.example",
+      "source": "simulated-endpoint",
+      "confidence": 97
+    },
+    {
+      "observed_at": "2026-12-15T09:00:00Z",
+      "expires_at": "2026-12-16T10:00:00Z",
+      "id": "LAB-006",
+      "kind": "ip",
+      "value": "2001:0db8::20",
+      "source": "historical-fixture",
+      "confidence": 88
+    },
+    {
+      "observed_at": "2026-12-16T11:00:00Z",
+      "expires_at": "2026-12-17T08:00:00Z",
+      "id": "LAB-007",
+      "kind": "domain",
+      "value": "later.example",
+      "source": "future-fixture",
+      "confidence": 99
+    }
+  ],
+  "allowlist": [
+    {
+      "kind": "domain",
+      "value": "HEALTHCHECK.example.",
+      "reason": "Approved exercise heartbeat; check the scope before closing",
+      "approved_at": "2026-12-16T07:00:00Z",
+      "expires_at": "2026-12-16T11:00:00Z"
+    }
+  ]
+}
